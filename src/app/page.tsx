@@ -1,69 +1,136 @@
 import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  Download,
+  ShieldCheck,
+  Sparkles,
+} from "lucide-react";
+import { GitHubIcon } from "@/components/ui/icons";
+import { DesktopMockup } from "@/components/home/desktop-mockup";
+import { FeatureBento } from "@/components/home/feature-bento";
+import { ReleaseCta } from "@/components/home/release-cta";
+import { TypingPlayground } from "@/components/home/typing-playground";
+import { VoiceShowcase } from "@/components/home/voice-showcase";
+import { WhyArun } from "@/components/home/why-arun";
+import { ScreenshotsGallery } from "@/components/screenshots-gallery";
+import { BadgePill, SectionHeading } from "@/components/ui/glass";
+import { SITE } from "@/data/site";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+    <div>
+      {/* Hero Section */}
+      <section className="relative mx-auto max-w-7xl px-4 pt-16 pb-14 sm:px-6 sm:pt-24 lg:px-8">
+        <div className="mx-auto max-w-4xl text-center">
+          <div className="mb-6 flex flex-wrap items-center justify-center gap-2.5">
+            <BadgePill tone="amber">
+              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+              v{SITE.version} GPUI Native Edition
+            </BadgePill>
+            <BadgePill tone="neutral">Windows 10 &amp; 11 (x64)</BadgePill>
+            <BadgePill tone="emerald">
+              <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
+              Zero Telemetry
+            </BadgePill>
+          </div>
+
+          <div className="mb-4 flex items-center justify-center gap-3">
             <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+              src="/images/arun-logo.png"
+              alt="Arun emblem"
+              width={56}
+              height={56}
+              priority
+              className="h-12 w-12 rounded-2xl object-contain sm:h-14 sm:w-14"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <span className="font-bengali text-2xl font-bold text-accent sm:text-3xl">
+              অরুণ
+            </span>
+          </div>
+
+          <h1 className="font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-6xl lg:text-[4.1rem] lg:leading-[1.06]">
+            Bangla Typing,{" "}
+            <span className="bg-gradient-to-r from-orange-500 via-amber-500 to-sky-500 bg-clip-text text-transparent">
+              Reimagined.
+            </span>
+          </h1>
+
+          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-secondary sm:text-xl">
+            Arun is a modern, privacy-first Bengali typing application for
+            Windows. Built purely with Rust and GPUI for sub-millisecond
+            phonetic transliteration, 5 fixed layouts, offline prediction, and
+            native voice typing—without WebView bloat.
+          </p>
+
+          <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
+            <Link
+              href="/download"
+              className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-orange-500/25 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              Download for Windows
+            </Link>
+            <a
+              href={SITE.githubRepo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass-pill inline-flex items-center gap-2 rounded-2xl px-6 py-3.5 text-sm font-semibold text-foreground transition hover:border-border-strong"
+            >
+              <GitHubIcon className="h-4 w-4" />
+              View on GitHub
+            </a>
+            <Link
+              href="/documentation/getting-started"
+              className="inline-flex items-center gap-1.5 rounded-2xl px-4 py-3 text-sm font-medium text-secondary transition hover:text-foreground"
+            >
+              Quick Start
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
-      </main>
+
+        {/* Realistic Desktop Application Mockup */}
+        <div className="mt-14 sm:mt-16">
+          <DesktopMockup />
+        </div>
+      </section>
+
+      {/* Feature Highlights Bento */}
+      <FeatureBento />
+
+      {/* Interactive Bengali & English Typing Demo */}
+      <TypingPlayground />
+
+      {/* Voice Typing Showcase */}
+      <VoiceShowcase />
+
+      {/* Product Screenshots Preview */}
+      <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+        <SectionHeading
+          eyebrow="Interface Gallery"
+          title="Five native GPUI surfaces. Zero focus stealing."
+          description="Settings Studio, Candidate Popup, Floating Top Bar, Voice Pill, and Avro Mouse On-Screen Keyboard—crafted for clarity and speed."
+        />
+        <div className="mt-12">
+          <ScreenshotsGallery limit={3} />
+        </div>
+        <div className="mt-8 text-center">
+          <Link
+            href="/screenshots"
+            className="glass-pill inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-foreground hover:border-border-strong"
+          >
+            Explore all 7 interface views
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
+
+      {/* Why Choose Arun & Verified Benchmarks */}
+      <WhyArun />
+
+      {/* Latest Release & Community CTA */}
+      <ReleaseCta />
     </div>
   );
 }
