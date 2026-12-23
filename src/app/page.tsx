@@ -35,18 +35,15 @@ export default function HomePage() {
             </BadgePill>
           </div>
 
-          <div className="mb-4 flex items-center justify-center gap-3">
+          <div className="mb-4 flex items-center justify-center">
             <Image
               src="/images/arun-logo.png"
-              alt="Arun emblem"
-              width={56}
-              height={56}
+              alt="Arun (অরুণ)"
+              width={64}
+              height={64}
               priority
-              className="h-12 w-12 rounded-2xl object-contain sm:h-14 sm:w-14"
+              className="h-14 w-14 rounded-2xl object-contain sm:h-16 sm:w-16"
             />
-            <span className="font-bengali text-2xl font-bold text-accent sm:text-3xl">
-              অরুণ
-            </span>
           </div>
 
           <h1 className="font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-6xl lg:text-[4.1rem] lg:leading-[1.06]">

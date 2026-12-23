@@ -63,24 +63,17 @@ export function Navbar() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="flex items-center gap-2.5 rounded-xl py-1 pr-2 transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            aria-label="Arun Home"
+            className="inline-flex items-center rounded-xl p-1 transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             <Image
               src="/images/arun-logo.png"
-              alt="Arun logo"
-              width={32}
-              height={32}
-              className="h-8 w-8 rounded-lg object-contain"
+              alt="Arun (অরুণ)"
+              width={36}
+              height={36}
+              className="h-9 w-9 rounded-lg object-contain"
               priority
             />
-            <div className="flex items-baseline gap-1.5">
-              <span className="font-display text-base font-bold tracking-tight text-foreground">
-                Arun
-              </span>
-              <span className="font-bengali text-sm font-semibold text-accent">
-                অরুণ
-              </span>
-            </div>
           </Link>
 
           {/* Desktop Navigation */}

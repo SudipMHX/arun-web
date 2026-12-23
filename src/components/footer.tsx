@@ -53,20 +53,18 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-6">
           <div className="lg:col-span-2">
-            <Link href="/" className="inline-flex items-center gap-2.5">
+            <Link
+              href="/"
+              aria-label="Arun Home"
+              className="inline-flex items-center rounded-xl transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
               <Image
                 src="/images/arun-logo.png"
-                alt="Arun logo"
-                width={34}
-                height={34}
-                className="h-8.5 w-8.5 rounded-lg object-contain"
+                alt="Arun (অরুণ)"
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-xl object-contain"
               />
-              <span className="font-display text-lg font-bold text-foreground">
-                Arun{" "}
-                <span className="font-bengali font-semibold text-accent">
-                  অরুণ
-                </span>
-              </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-secondary">
               {SITE.tagline} Native Rust & GPUI Bengali typing suite for Windows
