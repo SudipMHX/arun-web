@@ -160,7 +160,7 @@ export default function VoiceTypingDocsPage() {
           </h2>
           <p className="mt-2 text-sm text-secondary">
             When <strong>Spoken Punctuation</strong> is enabled, these spoken
-            phrases convert cleanly to punctuation without stray leading spaces:
+            phrases convert to punctuation marks without stray leading spaces:
           </p>
           <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[

@@ -29,7 +29,7 @@ export default function CommunityPage() {
           Open-Source Community
         </BadgePill>
         <h1 className="mt-4 font-display text-4xl font-extrabold tracking-tight text-foreground">
-          Build the future of Bengali typing together.
+          Collaborate on Bengali typing tools
         </h1>
         <p className="mt-3 text-base text-secondary">
           Arun is developed in the open under the Mozilla Public License 2.0.

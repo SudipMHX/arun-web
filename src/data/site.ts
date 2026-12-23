@@ -521,7 +521,7 @@ export const FAQ_ITEMS = [
     category: "Typing & Layouts",
     question: "Which fixed keyboard layouts are built in, and can I import custom layouts?",
     answer:
-      "Arun ships with 5 built-in fixed layouts: Probhat, National (Jatiya), Munir Optima (uni), Bornona, and Avro Easy. You can also import custom Avro v5 .avrolayout XML files—parsed through a hardened XML loader that rejects XXE/DTD entities and path traversal.",
+      "Arun ships with 5 built-in fixed layouts: Probhat, National (Jatiya), Munir Optima (uni), Bornona, and Avro Easy. You can also import custom Avro v5 .avrolayout XML files through a hardened XML loader that rejects XXE/DTD entities and path traversal.",
   },
   {
     category: "Typing & Layouts",
@@ -533,7 +533,7 @@ export const FAQ_ITEMS = [
     category: "Voice Typing",
     question: "How does Voice Typing work, and does it require the internet?",
     answer:
-      "Arun defaults to Local Whisper (whisper-cli.exe + ggml-*.bin) and also supports Sherpa-ONNX—both run 100% offline once you place the model files in %LOCALAPPDATA%\\arun\\models\\. An optional Cloud Whisper (BYOK) provider lets you connect your own HTTPS OpenAI-compatible transcription endpoint, keeping API keys strictly in RAM.",
+      "Arun defaults to Local Whisper (whisper-cli.exe + ggml-*.bin) and also supports Sherpa-ONNX; both run 100% offline once you place the model files in %LOCALAPPDATA%\\arun\\models\\. An optional Cloud Whisper (BYOK) provider lets you connect your own HTTPS OpenAI-compatible transcription endpoint, and keeps API keys in RAM only.",
   },
   {
     category: "Voice Typing",
@@ -574,7 +574,7 @@ export const CHANGELOG_ENTRIES = [
     title: "GPUI Native Edition — Initial Release",
     badge: "Current Release",
     highlights: [
-      "Migrated desktop UI from Tauri 2 + WebView2 to pure native Rust GPUI 0.3.0 (Direct3D 11 / DirectWrite), cutting idle RAM from ~166 MiB to ~90 MiB with zero child browser processes and 923 ms cold startup.",
+      "Migrated desktop UI from Tauri 2 + WebView2 to pure native Rust GPUI 0.3.0 (Direct3D 11 / DirectWrite). Idle RAM dropped from ~166 MiB to ~90 MiB with zero child browser processes and 923 ms cold startup.",
       "Implemented complete Avro-compatible Bangla phonetic engine (0.68 ms p50 single-keystroke latency against 159,426-word Database.db3), AutoCorrect (autodict.dct), Personal Dictionary, and Smart Typographic Quotes.",
       "Bundled 5 fixed layouts (Probhat, National/Jatiya, Munir Optima, Bornona, Avro Easy) plus hardened .avrolayout XML import and 4-layer interactive keymap preview.",
       "Added 100% offline RadixTrie + SQLite N-gram Next-Word Prediction (76.81 KiB memory footprint) with Pause Learning, Clear History, and excluded_apps controls.",

@@ -18,9 +18,9 @@ const ADVANTAGES = [
   },
   {
     icon: Lock,
-    title: "Privacy Without Compromise",
+    title: "Local-only privacy",
     detail:
-      "Zero telemetry, zero cloud keystroke logging, automatic ES_PASSWORD / UIA IsPassword suppression, and corrupt-file quarantine recovery.",
+      "Arun sends no telemetry and logs no keystrokes. It blocks local prediction learning and injection inside password fields via ES_PASSWORD and UIA IsPassword, and quarantines damaged config files on startup.",
   },
   {
     icon: CheckCircle2,
@@ -35,8 +35,8 @@ export function WhyArun() {
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="Why Choose Arun"
-        title="Measured speed. Verified reliability."
-        description="Every claim is backed by release-mode microbenchmarks and 341+ deterministic automated unit, integration, and security regression tests."
+        title="Measured speed and automated test coverage"
+        description="Numbers below come from release-mode microbenchmarks and 341+ deterministic unit, integration, and security regression tests."
       />
 
       {/* Benchmarks Strip */}

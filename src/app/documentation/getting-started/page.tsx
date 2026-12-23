@@ -150,7 +150,7 @@ export default function GettingStartedDocsPage() {
               </span>
               <div>
                 <p className="font-semibold text-foreground">
-                  Minimize cleanly to the Windows System Tray
+                  Minimize to the Windows System Tray
                 </p>
                 <p className="mt-0.5">
                   Closing Settings Studio (<code className="font-mono text-xs">X</code>)

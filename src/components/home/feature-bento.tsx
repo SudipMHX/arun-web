@@ -29,7 +29,7 @@ const BENTO_FEATURES = [
   {
     title: "5 Fixed Layouts + XML Import",
     description:
-      "Probhat, National (Jatiya), Munir Optima, Bornona, and Avro Easy built in—plus XXE-hardened .avrolayout XML import and 4-layer keymaps.",
+      "Probhat, National (Jatiya), Munir Optima, Bornona, and Avro Easy built in, alongside an XXE-hardened .avrolayout XML importer and 4-layer keymaps.",
     badge: "47-Key OSK",
     icon: Grid,
     colSpan: "md:col-span-1",
@@ -77,9 +77,9 @@ const BENTO_FEATURES = [
     spotlight: "rgba(56, 189, 248, 0.22)",
   },
   {
-    title: "Zero Telemetry. Password Protected.",
+    title: "Local-Only Privacy",
     description:
-      "Automatic ES_PASSWORD & UIA IsPassword suppression blocks learning and injection in password fields and excluded apps.",
+      "Automatic ES_PASSWORD and UIA IsPassword detection blocks learning and text injection inside password fields and excluded apps.",
     badge: "Privacy-First",
     icon: ShieldCheck,
     colSpan: "md:col-span-1",
@@ -102,9 +102,9 @@ export function FeatureBento() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <SectionHeading
-        eyebrow="Engineered for Craft & Speed"
-        title="Everything a modern Bengali keyboard should be."
-        description="Built from the ground up in Rust to respect your system resources, your privacy, and the nuances of Bengali typography."
+        eyebrow="Core Capabilities"
+        title="Everything a modern Bengali keyboard needs"
+        description="Built in Rust to stay light on memory, protect your privacy, and render Bengali script accurately across Windows apps."
       />
 
       <div className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-3">

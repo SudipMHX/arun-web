@@ -1,17 +1,13 @@
-<!-- BEGIN:nextjs-agent-rules -->
+---
+description: Workspace writing rules aligned with Wikipedia's Signs of AI writing (WP:AISIGNS) for natural, direct copy.
+---
 
-## This is NOT the Next.js you know
+# Content & Copy Guidelines
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+All copy across pages, components, metadata, and docs in this repository must read like clear human technical writing and avoid patterns cataloged in `https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing`:
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
-
-<!-- BEGIN:nextjs-agent-upgrade -->
-
-## Next.js upgrade reminders
-
-Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
-
-<!-- END:nextjs-agent-upgrade -->
+1. **Avoid em dashes (`—`) in prose:** Use commas, periods, or parentheses instead.
+2. **Avoid promotional buzzwords and inflated importance:** Skip words like *seamless, effortless, precision, cutting-edge, robust, showcase, underscore, delve, leverage, empower, future of, reimagined* (only quote the official app tagline *"Bangla Typing, Reimagined."* where identifying the desktop product).
+3. **Avoid slogan fragments and rule-of-three padding:** Prefer complete, varied sentences over stacked *"Short. Short."* headlines or forced triplets.
+4. **Avoid superficial `-ing` clauses and negative parallelisms:** Skip trailing `", highlighting..."` / `", showcasing..."` / `", keeping..."` clauses and *"not just X, but Y"* framing.
+5. **State verified facts directly:** Keep benchmarks, SHA-256 hashes, licenses, and implemented vs. planned distinctions accurate and plain.

@@ -24,8 +24,8 @@ export default function DocumentationHomePage() {
             Arun Documentation
           </h1>
           <p className="mt-3 text-base leading-relaxed text-secondary">
-            Everything you need to install, configure, and master Arun (অরুণ)
-            on Windows 10 and Windows 11—from your first phonetic sentence to
+            Guides to install, configure, and use Arun (অরুণ) on Windows 10 and
+            Windows 11, from typing your first phonetic sentence to setting up
             offline Whisper voice typing.
           </p>
         </div>

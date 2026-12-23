@@ -106,8 +106,8 @@ export function TypingPlayground() {
     <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="Live Phonetic & English Demo"
-        title="Type naturally in Romanized script. Get crisp Bangla."
-        description="Switch effortlessly between Bangla and English with F12, or toggle live Unicode and Bijoy 2000 ANSI output with Shift+F12."
+        title="Type in Romanized script to preview Bangla output"
+        description="Switch between Bangla and English with F12, or toggle live Unicode and Bijoy 2000 ANSI output with Shift+F12."
       />
 
       <GlassCard className="mx-auto mt-12 max-w-5xl p-6 sm:p-8" hoverEffect={false}>

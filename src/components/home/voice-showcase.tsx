@@ -52,8 +52,8 @@ export function VoiceShowcase() {
           <SectionHeading
             align="left"
             eyebrow="Native Voice Typing"
-            title="Speak Bengali. Punctuate naturally."
-            description="Press or hold Ctrl+Shift+V anywhere on Windows to open the non-activating Voice Pill. Adaptive Voice Activity Detection captures clean audio with zero browser dependencies."
+            title="Voice typing with spoken Bengali punctuation"
+            description="Press or hold Ctrl+Shift+V anywhere on Windows to open the non-activating Voice Pill. Adaptive Voice Activity Detection captures audio locally without browser dependencies."
           />
 
           <div className="mt-8 space-y-3">

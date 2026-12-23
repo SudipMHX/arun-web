@@ -87,7 +87,7 @@ export function ReleaseCta() {
           <div>
             <BadgePill tone="sky">Open Source &bull; MPL-2.0</BadgePill>
             <h2 className="mt-4 font-display text-2xl font-bold tracking-tight text-foreground">
-              Built in the open for Bengali computing.
+              Open source under MPL-2.0
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-secondary">
               Explore the 7-crate Rust + GPUI workspace, submit custom{" "}

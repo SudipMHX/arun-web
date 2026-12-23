@@ -36,12 +36,12 @@ export default function AboutPage() {
         </div>
         <BadgePill tone="amber">Dawn / Rising Sun &bull; অরুণ</BadgePill>
         <h1 className="mt-5 font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl">
-          Built for the future of Bengali typing on Windows.
+          A modern Bengali keyboard for Windows
         </h1>
         <p className="mt-4 text-base leading-relaxed text-secondary sm:text-lg">
-          &ldquo;Arun&rdquo; (অরুণ) means the rising sun at dawn—symbolizing a
-          fresh, lightweight, open-source chapter for Bengali input software on
-          modern Windows 10 and Windows 11.
+          &ldquo;Arun&rdquo; (অরুণ) means the rising sun at dawn. The project
+          brings a fast, open-source Bengali keyboard to Windows 10 and Windows
+          11.
         </p>
       </div>
 
@@ -53,13 +53,12 @@ export default function AboutPage() {
             Vision
           </div>
           <h2 className="mt-2 font-display text-2xl font-bold text-foreground">
-            Effortless Bengali expression in every Windows app
+            Type Bengali across all your Windows apps
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-secondary">
-            Writing Bengali on desktop should feel instantaneous, modern, and
-            respectful of user privacy—whether composing emails in a browser,
-            editing code, publishing with legacy Bijoy fonts, or dictating by
-            voice offline.
+            Typing Bengali on Windows should be fast and private, whether you
+            are writing email in a browser, editing code, formatting legacy
+            Bijoy documents, or dictating offline by voice.
           </p>
         </GlassCard>
 
@@ -85,7 +84,7 @@ export default function AboutPage() {
         <SectionHeading
           eyebrow="Engineering Story"
           title="From clean-room foundation to pure GPUI"
-          description="Arun progressed through 8 disciplined engineering phases plus a full GPUI desktop migration—eliminating WebView2 in favor of a single native Rust binary."
+          description="Arun moved through 8 engineering phases and a GPUI desktop migration, replacing WebView2 with a single native Rust binary."
         />
         <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
           <GlassCard className="p-6">
@@ -113,7 +112,7 @@ export default function AboutPage() {
             <p className="mt-2 text-sm leading-relaxed text-secondary">
               Protected against XML XXE/DTD attacks, path traversal, CSS theme
               injection, recursive SendInput loops, and password-field learning
-              leaks—verified by 341+ deterministic automated tests.
+              leaks, and verified by 341+ automated tests.
             </p>
           </GlassCard>
 

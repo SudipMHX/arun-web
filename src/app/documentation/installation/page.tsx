@@ -50,7 +50,7 @@ export default function InstallationDocsPage() {
               and verify its SHA-256 checksum.
             </li>
             <li>
-              Run the installer—it installs cleanly in per-user mode to{" "}
+              Run the installer. It installs in per-user mode to{" "}
               <code className="font-mono text-xs">%LOCALAPPDATA%\ARUN</code>{" "}
               with no Administrator prompt.
             </li>
@@ -155,9 +155,9 @@ export default function InstallationDocsPage() {
             <p className="mt-2 text-sm leading-relaxed text-secondary">
               Right-click the ARUN tray icon and choose <strong>Exit</strong>,
               then uninstall via <strong>Windows Settings → Apps → Installed apps</strong>.
-              The uninstaller automatically removes the{" "}
+              The uninstaller removes the{" "}
               <code className="font-mono text-xs">HKCU\...\Run\ARUN</code>{" "}
-              autostart entry.
+              autostart entry automatically.
             </p>
           </GlassCard>
         </div>

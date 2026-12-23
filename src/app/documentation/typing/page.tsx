@@ -39,7 +39,7 @@ export default function TypingDocsPage() {
             Bengali Phonetic &amp; English Typing
           </h1>
           <p className="mt-3 text-base text-secondary">
-            Arun supports effortless switching between English pass-through and
+            Arun lets you switch directly between English pass-through and
             Bengali input via Avro Phonetic or 5 built-in positional layouts.
           </p>
         </div>

@@ -160,7 +160,7 @@ export default function DownloadPage() {
             </div>
             <p className="mt-4 text-sm leading-relaxed text-secondary">
               {RELEASE_ARTIFACTS.portable.notes} Ideal for USB drives or shared
-              PCs—leaves{" "}
+              PCs: it leaves{" "}
               <code className="font-mono text-xs">%APPDATA%</code> untouched and
               creates no Windows Installed Apps entry.
             </p>

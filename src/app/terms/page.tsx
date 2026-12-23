@@ -59,12 +59,12 @@ export default function TermsPage() {
             3. Third-Party Services, Models &amp; Fonts
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-secondary">
-            Optional third-party components—such as user-provided{" "}
+            Optional third-party components, such as user-provided{" "}
             <code className="font-mono text-xs">whisper.cpp</code> (MIT),{" "}
             <code className="font-mono text-xs">Sherpa-ONNX</code> (Apache-2.0),
             BYOK Cloud Whisper API endpoints, custom{" "}
             <code className="font-mono text-xs">.avrolayout</code> files, and
-            installed Bengali fonts—remain subject to their own respective
+            installed Bengali fonts, remain subject to their own respective
             licenses and terms.
           </p>
         </GlassCard>

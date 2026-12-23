@@ -29,12 +29,12 @@ export default function FeaturesPage() {
       <div className="mx-auto max-w-3xl text-center">
         <BadgePill tone="amber">Complete Feature Overview &bull; v0.1.0</BadgePill>
         <h1 className="mt-5 font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl">
-          Precision Bengali input, engineered in pure Rust.
+          Fast Bengali input written in pure Rust
         </h1>
         <p className="mt-4 text-base leading-relaxed text-secondary sm:text-lg">
           Every core feature below is implemented and verified in the Arun
-          v0.1.0 GPUI desktop release—with planned future milestones clearly
-          separated.
+          v0.1.0 GPUI desktop release, with planned future items listed
+          separately.
         </p>
       </div>
 
@@ -84,8 +84,8 @@ export default function FeaturesPage() {
                 0.68 ms <span className="text-base font-normal text-secondary">p50</span>
               </p>
               <p className="mt-1 text-xs text-secondary">
-                Single-keystroke DB-backed IME pipeline (1.17 ms p99) — over 4×
-                faster than the 5 ms human-perceptible threshold.
+                Single-keystroke DB-backed IME pipeline (1.17 ms p99), well
+                under the 5 ms latency target.
               </p>
               <Link
                 href="/documentation/typing"
@@ -144,7 +144,7 @@ export default function FeaturesPage() {
             <p className="mt-3 text-sm leading-relaxed text-secondary">
               A compressed UTF-8 <code className="font-mono text-xs">RadixTrie</code>{" "}
               and local SQLite trigram/bigram database suggest up to 5 next
-              words after every committed word—consuming just{" "}
+              words after each committed word, using{" "}
               <strong>76.81 KiB</strong> of memory.
             </p>
             <ul className="mt-4 space-y-2 text-sm text-secondary">
@@ -176,7 +176,7 @@ export default function FeaturesPage() {
             <p className="mt-3 text-sm leading-relaxed text-secondary">
               Native 16 kHz PCM audio capture via <code className="font-mono text-xs">cpal</code>{" "}
               with adaptive Voice Activity Detection (VAD) and three pluggable
-              speech providers—no WebView required.
+              speech providers, without any WebView dependency.
             </p>
             <ul className="mt-4 space-y-2 text-sm text-secondary">
               <li className="flex items-start gap-2">
@@ -278,8 +278,8 @@ export default function FeaturesPage() {
                 If <code className="font-mono text-xs">config.json</code> or{" "}
                 <code className="font-mono text-xs">learning.db</code> is ever
                 corrupted, Arun quarantines the file as{" "}
-                <code className="font-mono text-xs">.corrupt.*</code> and recovers
-                cleanly. Drop an <code className="font-mono text-xs">arun.portable</code>{" "}
+                <code className="font-mono text-xs">.corrupt.*</code> and falls
+                back to defaults. Drop an <code className="font-mono text-xs">arun.portable</code>{" "}
                 file beside the binary to keep all settings in{" "}
                 <code className="font-mono text-xs">.\data\</code>.
               </p>

@@ -54,10 +54,10 @@ export default function HomePage() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-secondary sm:text-xl">
-            Arun is a modern, privacy-first Bengali typing application for
-            Windows. Built purely with Rust and GPUI for sub-millisecond
-            phonetic transliteration, 5 fixed layouts, offline prediction, and
-            native voice typing—without WebView bloat.
+            Arun is a Bengali typing application for Windows 10 and Windows 11.
+            Written in Rust and GPUI, it gives you sub-millisecond phonetic
+            transliteration, 5 fixed layouts, offline prediction, and native
+            voice typing without WebView bloat.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
@@ -106,8 +106,8 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Interface Gallery"
-          title="Five native GPUI surfaces. Zero focus stealing."
-          description="Settings Studio, Candidate Popup, Floating Top Bar, Voice Pill, and Avro Mouse On-Screen Keyboard—crafted for clarity and speed."
+          title="Five native GPUI windows that never steal focus"
+          description="Settings Studio, Candidate Popup, Floating Top Bar, Voice Pill, and Avro Mouse On-Screen Keyboard, designed for daily Bengali writing."
         />
         <div className="mt-12">
           <ScreenshotsGallery limit={3} />

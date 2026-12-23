@@ -67,7 +67,7 @@ export default function SupportPage() {
           </p>
           <p className="mt-3 rounded-xl border border-border bg-surface-muted/60 p-3 text-xs text-secondary">
             <strong className="text-foreground">Fix:</strong> Run your editor or
-            terminal at standard user privilege—or exit Arun from the system
+            terminal at standard user privilege, or exit Arun from the system
             tray and relaunch Arun via <em>Run as administrator</em>.
           </p>
         </GlassCard>
@@ -162,7 +162,7 @@ export default function SupportPage() {
             <code className="font-mono text-xs">learning.db</code> is corrupted,
             Arun renames it to{" "}
             <code className="font-mono text-xs">&lt;file&gt;.corrupt.&lt;epoch&gt;</code>{" "}
-            instead of crashing, and starts cleanly with defaults.
+            instead of crashing, and starts with default settings.
           </p>
         </GlassCard>
 
@@ -181,8 +181,8 @@ export default function SupportPage() {
             <Link href="/download" className="text-accent underline">
               Download page
             </Link>{" "}
-            or build from source. Arun uses standard user-mode hooks—never
-            kernel drivers or network exfiltration.
+            or build from source. Arun uses standard user-mode hooks rather than
+            kernel drivers or network reporting.
           </p>
         </GlassCard>
       </div>
