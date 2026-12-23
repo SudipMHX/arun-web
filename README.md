@@ -12,7 +12,7 @@
     &nbsp;•&nbsp;
     <a href="https://arunkeyboard.vercel.app/documentation"><strong>Documentation</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://arunkeyboard.vercel.app/download"><strong>Download v0.1.0</strong></a>
+    <a href="https://github.com/SudipMHX/arun-keyboard/releases"><strong>Download v0.1.0</strong></a>
   </p>
 </div>
 
